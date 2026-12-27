@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#3B1F47" android:pathData="M54,2a52,52 0,1 1,-0.1 0z"/>
+    <!-- orejas y cuerpo -->
+    <path android:fillColor="#B9733E" android:pathData="M26,20L44,32L64,32L82,20L82,66C82,84 70,94 54,94C38,94 26,84 26,66Z"/>
+    <path android:fillColor="#E9C79A" android:pathData="M38,62C44,56 64,56 70,62C72,80 64,88 54,88C44,88 36,80 38,62Z"/>
+    <!-- ojos con gafas redondas -->
+    <path android:fillColor="#FFF4DC" android:strokeColor="#E8A33D" android:strokeWidth="3" android:pathData="M41,35a11,11 0,1 1,-0.1 0z M67,35a11,11 0,1 1,-0.1 0z"/>
+    <path android:fillColor="#231322" android:pathData="M42,41a5,5 0,1 1,-0.1 0z M66,41a5,5 0,1 1,-0.1 0z"/>
+    <path android:fillColor="#E8812D" android:pathData="M50,52L58,52L54,60Z"/>
+    <!-- cámara -->
+    <path android:fillColor="#4F6B45" android:pathData="M36,66h36v20h-36z"/>
+    <path android:fillColor="#231322" android:strokeColor="#E8A33D" android:strokeWidth="2.5" android:pathData="M54,69a7,7 0,1 1,-0.1 0z"/>
+</vector>
